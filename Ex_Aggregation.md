@@ -1,3 +1,5 @@
+#Direct/indirect seasonal adjustment
+
 Direct-indirect seasonal adjustment can be easily processed using the command lines tool. We describe below the chain of commands that should be used for that purpose, using random time series.
 
 - Create (or read from any source) the time series
