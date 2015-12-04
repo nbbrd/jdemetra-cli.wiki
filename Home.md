@@ -29,10 +29,12 @@ By default, most commands print the result on the standard output. This behavior
 
 Command | description
 ------- | -----------
+terror | Check of the last onservations
 ts2outliers | Anomaly detection
 ts2chart | Chart generation
 ts2dstats | Descriptive statistics
 ts2sa | Seasonal adjustment
+ts2seasonalitytests | Seasonality tests
 sa2ts | SA export to TS
 odbc2ts | ODBC import
 random2ts | Random import
@@ -40,9 +42,11 @@ sdmx2ts | SDMX import
 spreadsheet2ts | Spreadsheet import
 ts2spreadsheet | Spreadsheet export
 txt2ts | Text (csv, tsv, ...) import
-sdmx2ts | SDMX import
 xml2ts | XML import
 tsaggregate | Aggregation
 tsfilter | Filtering
 
-
+### Experimental commands
+Command | description
+------- | -----------
+stm_airline | Comparison structural/airline models
