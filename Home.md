@@ -25,28 +25,30 @@ The command-line help can be triggered by using the option `-?`.
 By default, most commands print the result on the standard output. This behavior is useful for combining commands.  
 `$ spreadsheet2ts data.xslx | ts2outliers -o result.xml -f`
 
+Two commands can be chained provided that the output of the first can be used as input by the second. See below for a description of the I/O
+
 #Available commands
 
-Command | description
-------- | -----------
-terror | Check of the last onservations
-ts2outliers | Anomaly detection
-ts2chart | Chart generation
-ts2dstats | Descriptive statistics
-ts2sa | Seasonal adjustment
-ts2seasonalitytests | Seasonality tests
-sa2ts | SA export to TS
-odbc2ts | ODBC import
-random2ts | Random import
-sdmx2ts | SDMX import
-spreadsheet2ts | Spreadsheet import
-ts2spreadsheet | Spreadsheet export
-txt2ts | Text (csv, tsv, ...) import
-xml2ts | XML import
-tsaggregate | Aggregation
-tsfilter | Filtering
+Command | description |input | output
+------- | ----------- |----- | ------
+terror | Check of the last observations | tsxml, json | _csv_
+ts2outliers | Anomaly detection | tsxml, json | _specific xml_
+ts2chart | Chart generation | tsxml, json | _chart_
+ts2dstats | Descriptive statistics | tsxml, json | _specific xml_
+ts2sa | Seasonal adjustment | tsxml,json | saxml, json(sa)
+ts2seasonalitytests | Seasonality tests | tsxml,json | _csv_
+sa2ts | SA export to TS | saxml, json(sa)
+odbc2ts | ODBC import | | tsxml, json
+random2ts | Random import | | tsxml, json
+sdmx2ts | SDMX import | | tsxml, json
+spreadsheet2ts | Spreadsheet import | xls...| tsxml, json
+ts2spreadsheet | Spreadsheet export | tsxml, json | xls...
+txt2ts | Text import | csv, tsv, txt... | tsxml, json
+xml2ts | XML import | | tsxml, json
+tsaggregate | Aggregation | tsxml, json | tsxml, json
+tsfilter | Filtering | tsxml, json | tsxml, json
 
 ### Experimental commands
-Command | description
-------- | -----------
-stm_airline | Comparison structural/airline models
+Command | description |input | output
+------- | ----------- |----- | ------
+stm_airline | Comparison structural/airline models | tsxml, json | -csv-
