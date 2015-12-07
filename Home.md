@@ -1,6 +1,6 @@
 #Overview
 
-The commands follow the conventional Unix option syntaxes with [short and long options](Short-and-long-options).
+The commands follow the conventional Unix option syntaxes with [short (eg -?) and long (eg --help) options](Short-and-long-options).
 
 A command-line help can be triggered by using the option `-?`.
 
