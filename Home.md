@@ -20,7 +20,7 @@ ts2dstats | Descriptive statistics | tsxml, json | _specific xml_
 ts2sa | Seasonal adjustment | tsxml,json | saxml, json(sa)
 ts2seasonalitytests | Seasonality tests | tsxml,json | _csv_
 sa2ts | SA export to TS | saxml, json(sa)
-odbc2ts | ODBC import | | tsxml, json
+[odbc2ts](cmd_odbc2ts) | ODBC import | | tsxml, json
 random2ts | Random import | | tsxml, json
 sdmx2ts | SDMX import | | tsxml, json
 spreadsheet2ts | Spreadsheet import | xls...| tsxml, json
