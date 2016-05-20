@@ -13,29 +13,29 @@ Two commands can be chained provided that the output of the first can be used as
 
 Command | description |input | output
 ------- | ----------- |----- | ------
-terror | Check of the last observations | tsxml, json | _csv_
-ts2outliers | Anomaly detection | tsxml, json | _specific xml_
-ts2dstats | Descriptive statistics | tsxml, json | _specific xml_
-ts2sa | Seasonal adjustment | tsxml,json | saxml, json(sa)
-ts2seasonalitytests | Seasonality tests | tsxml,json | _csv_
-sa2ts | SA export to TS | saxml, json(sa)
-tsaggregate | Aggregation | tsxml, json | tsxml, json
-tscrop | Filtering | tsxml, json | tsxml, json
-tsclean | Cleaning | tsxml, json | tsxml, json
+terror | Check of the last observations | ts | _csv_
+ts2outliers | Anomaly detection | ts | outliers
+ts2dstats | Descriptive statistics | ts | dstats
+ts2sa | Seasonal adjustment | ts | sa
+ts2seasonalitytests | Seasonality tests | ts | _csv_
+sa2ts | SA export to TS | sa | ts
+tsaggregate | Aggregation | ts | ts
+tscrop | Filtering | ts | ts
+tsclean | Cleaning | ts | ts
 
 ### I/O commands
 Command | description |input | output
 ------- | ----------- |----- | ------
-ts2chart | Chart generation | tsxml, json | _chart_
-[odbc2ts](cmd_odbc2ts) | ODBC import | | tsxml, json
-random2ts | Random import | | tsxml, json
-sdmx2ts | SDMX import | | tsxml, json
-spreadsheet2ts | Spreadsheet import | xls...| tsxml, json
-ts2spreadsheet | Spreadsheet export | tsxml, json | xls...
-txt2ts | Text import | csv, tsv, txt... | tsxml, json
-xml2ts | XML import | | tsxml, json
+ts2chart | Chart generation | ts | image
+[odbc2ts](cmd_odbc2ts) | ODBC import | - | ts
+random2ts | Random import | - | ts
+sdmx2ts | SDMX import | sdmx-data | ts
+spreadsheet2ts | Spreadsheet import | spreadsheet | ts
+ts2spreadsheet | Spreadsheet export | ts | spreadsheet 
+txt2ts | Text import | csv, tsv, txt... | ts
+xml2ts | XML import | _xml_ | ts
 
 ### Experimental commands
 Command | description |input | output
 ------- | ----------- |----- | ------
-stm_airline | Comparison structural/airline models | tsxml, json | -csv-
+stm_airline | Comparison structural/airline models | ts | -csv-
