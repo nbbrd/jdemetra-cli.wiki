@@ -13,7 +13,7 @@ Two commands can be chained provided that the output of the first can be used as
 
 Command | description |input | output
 ------- | ----------- |----- | ------
-terror | Check of the last observations | ts | _csv_
+terror | Check of the last observations | [ts](Data-types#ts) | _csv_
 ts2outliers | Anomaly detection | ts | outliers
 ts2dstats | Descriptive statistics | ts | dstats
 ts2sa | Seasonal adjustment | ts | sa
