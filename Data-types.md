@@ -9,9 +9,9 @@ Supported file formats:
 
 | Name | Extensions | Media types |
 | --- | --- | --- |
-| XML | .xml | `text/xml` |
-| JSON | .json | `application/json` |
-| YAML | .yml, .yaml | `application/yaml` |
+| XML | .xml | `text/xml` <br> `application/vnd.demetra.ts+xml` |
+| JSON | .json | `application/json` <br> `application/vnd.demetra.ts+json` |
+| YAML | .yml, .yaml | `application/yaml` <br> `application/vnd.demetra.ts+yml` |
 
 ## outliers
 
@@ -29,11 +29,11 @@ Supported file formats:
 
 | Name | Extensions | Media types |
 | --- | --- | --- |
-| Excel | .xls | `application/vnd.ms-excel` |
-| Excel | .xlsx | `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet` |
-| opendocument | .odt | `application/vnd.oasis.opendocument.spreadsheet` |
-| spreadsheet-ml| .xml| |
-| html | .html, .htm | `text/html` |
+| Excel 97/2003 Workbook | .xls | `application/vnd.ms-excel` |
+| Excel Workbook | .xlsx | `application/vnd.openxmlformats-officedocument.spreadsheetml.sheet` |
+| OpenDocument Spreadsheet | .odt | `application/vnd.oasis.opendocument.spreadsheet` |
+| XML Spreadsheet 2003 | .xml| `text/xml` |
+| HTML | .html, .htm | `text/html` |
 
 ## image
 
@@ -43,7 +43,7 @@ Supported file formats:
 
 | Name | Extensions | Media types |
 | --- | --- | --- |
-| JPEG | .jpg | `image/jpeg` |
-| PNG | .png| `image/png` |
+| JPEG | .jpeg, .jpg | `image/jpeg` |
+| PNG | .png | `image/png` |
 | SVG | .svg | `image/svg+xml` |
 | Compressed SVG | .svgz | `image/svg+xml-compressed` |
