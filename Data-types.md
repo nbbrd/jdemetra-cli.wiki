@@ -1,6 +1,6 @@
 # Data types
 
-## ts
+## tscollection
 
 A time series collection.  
 It contains several time series. Each time series might contains metadata and data.  
@@ -9,9 +9,9 @@ Supported file formats:
 
 | Name | Extensions | Media types |
 | --- | --- | --- |
-| XML | .xml | `text/xml` <br> `application/vnd.demetra.ts+xml` |
-| JSON | .json | `application/json` <br> `application/vnd.demetra.ts+json` |
-| YAML | .yml, .yaml | `application/yaml` <br> `application/vnd.demetra.ts+yml` |
+| XML | .xml | `text/xml` <br> `application/vnd.demetra.tscollection+xml` |
+| JSON | .json | `application/json` <br> `application/vnd.demetra.tscollection+json` |
+| YAML | .yml, .yaml | `application/yaml` <br> `application/vnd.demetra.tscollection+yml` |
 
 ## outliers
 
