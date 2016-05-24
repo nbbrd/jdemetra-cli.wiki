@@ -13,29 +13,29 @@ Two commands can be chained provided that the output of the first can be used as
 
 Command | description |input | output
 ------- | ----------- |----- | ------
-`terror` | Check of the last observations | [ts](Data-types#ts) | _csv_
-`ts2outliers` | Anomaly detection | [ts](Data-types#ts) | [outliers](Data-types#outliers)
-`ts2dstats` | Descriptive statistics | [ts](Data-types#ts) | [dstats](Data-types#dstats)
-`ts2sa` | Seasonal adjustment | [ts](Data-types#ts) | [sa](Data-types#sa)
-`ts2seasonalitytests` | Seasonality tests | [ts](Data-types#ts) | _csv_
-`sa2ts` | SA export to TS | [sa](Data-types#sa) | [ts](Data-types#ts)
-`tsaggregate` | Aggregation | [ts](Data-types#ts) | [ts](Data-types#ts)
-`tscrop` | Filtering | [ts](Data-types#ts) | [ts](Data-types#ts)
-`tsclean` | Cleaning | [ts](Data-types#ts) | [ts](Data-types#ts)
+`terror` | Check of the last observations | [ts-collection](Data-types#tscollection) | _csv_
+`ts2outliers` | Anomaly detection | [ts-collection](Data-types#tscollection) | [outliers](Data-types#outliers)
+`ts2dstats` | Descriptive statistics | [ts-collection](Data-types#tscollection) | [dstats](Data-types#dstats)
+`ts2sa` | Seasonal adjustment | [ts-collection](Data-types#tscollection) | [sa](Data-types#sa)
+`ts2seasonalitytests` | Seasonality tests | [ts-collection](Data-types#tscollection) | _csv_
+`sa2ts` | SA export to TS | [sa](Data-types#sa) | [ts-collection](Data-types#tscollection)
+`tsaggregate` | Aggregation | [ts-collection](Data-types#tscollection) | [ts-collection](Data-types#tscollection)
+`tscrop` | Filtering | [ts-collection](Data-types#tscollection) | [ts-collection](Data-types#tscollection)
+`tsclean` | Cleaning | [ts-collection](Data-types#tscollection) | [ts-collection](Data-types#tscollection)
 
 ### I/O commands
 Command | description |input | output
 ------- | ----------- |----- | ------
-`ts2chart` | Chart generation | [ts](Data-types#ts) | [image](Data-types#image)
-[`odbc2ts`](cmd_odbc2ts) | ODBC import | - | [ts](Data-types#ts)
-`random2ts` | Random import | - | [ts](Data-types#ts)
-`sdmx2ts` | SDMX import | [sdmx-data](Data-types#sdmx-data) | [ts](Data-types#ts)
-`spreadsheet2ts` | Spreadsheet import | [spreadsheet](Data-types#spreadsheet) | [ts](Data-types#ts)
-`ts2spreadsheet` | Spreadsheet export | [ts](Data-types#ts) | [spreadsheet](Data-types#spreadsheet)
-`txt2ts` | Text import | csv, tsv, txt... | [ts](Data-types#ts)
-`xml2ts` | XML import | _xml_ | [ts](Data-types#ts)
+`ts2chart` | Chart generation | [ts-collection](Data-types#tscollection) | [image](Data-types#image)
+[`odbc2ts`](cmd_odbc2ts) | ODBC import | - | [ts-collection](Data-types#tscollection)
+`random2ts` | Random import | - | [ts-collection](Data-types#tscollection)
+`sdmx2ts` | SDMX import | [sdmx-data](Data-types#sdmx-data) | [ts-collection](Data-types#tscollection)
+`spreadsheet2ts` | Spreadsheet import | [spreadsheet](Data-types#spreadsheet) | [ts-collection](Data-types#tscollection)
+`ts2spreadsheet` | Spreadsheet export | [ts-collection](Data-types#tscollection) | [spreadsheet](Data-types#spreadsheet)
+`txt2ts` | Text import | csv, tsv, txt... | [ts-collection](Data-types#tscollection)
+`xml2ts` | XML import | _xml_ | [ts-collection](Data-types#tscollection)
 
 ### Experimental commands
 Command | description |input | output
 ------- | ----------- |----- | ------
-`stm_airline` | Comparison structural/airline models | [ts](Data-types#ts) | -csv-
+`stm_airline` | Comparison structural/airline models | [ts-collection](Data-types#tscollection) | -csv-
