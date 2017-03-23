@@ -1,7 +1,7 @@
-##Name
+## Name
 odbc2ts - Retrieve time series from an ODBC DSN
 
-##Synopsis
+## Synopsis
 ```
 odbc2ts [-? | --help] [--version] [-v | --verbose]  
         [--dsn=<dsn>] [--table=<table>] [--dims=<dimColumns>] 
@@ -11,6 +11,6 @@ odbc2ts [-? | --help] [--version] [-v | --verbose]
         [(-o | --output) <file>] [(--ot | --output-type) <mediaType>] [-f | --format]
 ```
 
-##Description
+## Description
 
-##Options
+## Options
