@@ -1,4 +1,4 @@
-#Overview
+# Overview
 
 The commands follow the conventional Unix option syntaxes with [short and long options](Short-and-long-options) (e.g. `-?` and `--help`).
 
@@ -7,9 +7,9 @@ A command-line help can be triggered by using the option `-?`.
 By default, most commands print the result on the standard output. This behavior is useful for combining commands.  
 `$ dem spreadsheet2ts data.xslx | dem ts2outliers -o result.xml -f`
 
-Two commands can be chained provided that the output of the first can be used as input by the second. See below for a description of the I/O
+Two commands can be chained provided that the output of the first can be used as input by the second. See below for a description of the I/O.
 
-#Available commands
+# Available commands
 
 Command | description |input | output
 ------- | ----------- |----- | ------
