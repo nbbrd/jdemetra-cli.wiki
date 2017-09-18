@@ -34,8 +34,15 @@ Command | description |input | output
 `ts2spreadsheet` | Spreadsheet export | [ts-collection](Data-types#tscollection) | [spreadsheet](Data-types#spreadsheet)
 `txt2ts` | Text import | csv, tsv, txt... | [ts-collection](Data-types#tscollection)
 `xml2ts` | XML import | _xml_ | [ts-collection](Data-types#tscollection)
+`uri2ts` | URI import | uri | [ts-collection](Data-types#tscollection)
 
 ### Experimental commands
 Command | description |input | output
 ------- | ----------- |----- | ------
-`stm_airline` | Comparison structural/airline models | [ts-collection](Data-types#tscollection) | -csv-
+`cholette` | - | - | -
+`denton` | - | - | -
+`expander` | - | - | -
+`proxytest` | - | - | -
+`ssfdenton` | - | - | -
+`workspace` | - | - | -
+
