@@ -44,5 +44,5 @@ Command | description |input | output
 `expander` | - | - | -
 `proxytest` | - | - | -
 `ssfdenton` | - | - | -
-`workspace` | - | - | -
+[`workspace`](cmd_workspace) | - | - | -
 
